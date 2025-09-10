@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="description" content="Dr. Guido Díaz Ortega, especialista en Ortopedia y Traumatología. 20 años aliviando el dolor con tratamientos avanzados. ¡Agenda tu cita hoy!"><meta property="og:title" content="Dr. Guido Díaz Ortega"><meta property="og:description" content="Dr. Guido Díaz Ortega, especialista en Ortopedia y Traumatología. 20 años aliviando el dolor con tratamientos avanzados. ¡Agenda tu cita hoy!"><meta property="og:image" content="https://drguidodiazortega.com/imagenes/fotodeperfilguidodiaz.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Dr. Guido Díaz Ortega"><meta name="twitter:description" content="Dr. Guido Díaz Ortega, especialista en Ortopedia y Traumatología. 20 años aliviando el dolor con tratamientos avanzados. ¡Agenda tu cita hoy!"><meta name="twitter:image" content="https://drguidodiazortega.com/imagenes/fotodeperfilguidodiaz.jpg">
+	<title>Dr. Guido D&iacute;az Ortega</title>
+	<link href="https://drguidodiazortega.com/imagenes/favicon40x40.jpg" rel="icon" type="image/jpeg" />
+	<style type="text/css">@charset "UTF-8";
+    :root {
+          --primary-color: #020155;
+          --secondary-color: #c7c7c7;
+      }
+      
+      body {
+          margin: 0;
+          padding: 0;
+          font-family: Montserrat, sans-serif;
+          line-height: 1.5;
+          padding-top: 64px;
+      }
+
+      .container {
+          width: 100%;
+          padding: 0 1rem;
+          margin: 0 auto;
+          max-width: 100%;
+      }
+
+      @media (min-width: 640px) {
+        .container {
+          max-width: 640px;
+        }
+      }
+
+      @media (min-width: 768px) {
+        .container {
+          max-width: 768px;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .container {
+          max-width: 1024px;
+        }
+      }
+
+      @media (min-width: 1280px) {
+        .container {
+          max-width: 1280px;
+        }
+      }
+
+      .header {
+          position: fixed;
+          top: 0;
+          left: 0;
+          right: 0;
+          height: 64px;
+          background: white;
+          box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 0 1rem;
+          z-index: 1000;
+      }
+
+      .logo {
+          height: 40px;
+          width: 160px;
+          margin-right: 1rem;
+      }
+
+      .header-buttons {
+          display: flex;
+          gap: 1rem;
+      }
+
+      .btn {
+          display: inline-flex;
+          align-items: center;
+          padding: 0.5rem 1rem;
+          border-radius: 0.375rem;
+          font-weight: 500;
+          text-decoration: none;
+          color: white;
+          transition: opacity 0.2s;
+      }
+
+      .btn:hover {
+          opacity: 0.9;
+      }
+
+      .btn-primary {
+          background-color: var(--primary-color);
+      }
+
+      .hero {
+          padding: 4rem 1rem;
+          text-align: center;
+          background-color: #f8f9fa;
+      }
+
+      .profile-image {
+          width: 192px;
+          height: 192px;
+          border-radius: 50%;
+          margin: 0 auto 2rem;
+          border: 4px solid white;
+          box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+          overflow: hidden;
+      }
+
+      .profile-image img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+      }
+
+      .hero h1 {
+          margin: 0 0 0.5rem;
+          font-size: 2.5rem;
+          color: #1a1a1a;
+      }
+
+      .hero-subtitle {
+        margin: 0 0 2rem;
+        font-size: 1.5rem;
+        color: #666;
+      }
+
+      .hero-buttons {
+          display: flex;
+          gap: 1rem;
+          justify-content: center;
+      }
+
+      .section {
+          padding: 4rem 1rem;
+      }
+
+      .section-title {
+          text-align: center;
+          font-size: 2rem;
+          margin-bottom: 2rem;
+          color: #1a1a1a;
+      }
+
+      .features-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+          gap: 2rem;
+          max-width: 1200px;
+          margin: 0 auto;
+      }
+
+      .feature-card {
+          background: white;
+          padding: 1.5rem;
+          border-radius: 0.5rem;
+          box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      }
+
+      .feature-card h3 {
+          color: var(--secondary-color);
+          margin: 0 0 1rem;
+          font-size: 1.25rem;
+      }
+
+      .video-container {
+          position: relative;
+          padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+          height: 0;
+          overflow: hidden;
+          max-width: 100%;
+          cursor: pointer; /* Añadido para indicar que es interactivo */
+      }
+
+      /* Estilos para la fachada del video (antes del iframe) */
+      .video-container img {
+          width: 100%;
+          height: auto;
+          display: block;
+      }
+
+      .video-container .play-button {
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          width: 60px;
+          height: 60px;
+          background-color: rgba(0, 0, 0, 0.5);
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          color: white;
+          font-size: 24px; /* Ajusta el tamaño del icono */
+      }
+      /* Estilo para el icono de play (usando un pseudo-elemento) */
+        .video-container .play-button::before {
+            content: "▶"; /* Triángulo (puedes usar un SVG si quieres) */
+        }
+
+
+      .video-container iframe {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+      }
+
+      .process-grid {
+          display: grid;
+          grid-template-columns: 1fr;
+          gap: 2rem;
+          max-width: 1200px;
+          margin: 0 auto;
+      }
+
+      @media (min-width: 768px) {
+          .process-grid {
+              grid-template-columns: 1fr 1fr;
+          }
+      }
+
+      .process-steps {
+          display: flex;
+          flex-direction: column;
+          gap: 1.5rem;
+      }
+
+      .process-step {
+          display: flex;
+          gap: 1rem;
+          align-items: flex-start;
+      }
+
+      .step-number {
+          background-color: var(--secondary-color);
+          color: white;
+          width: 2rem;
+          height: 2rem;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          flex-shrink: 0;
+      }
+
+      .process-image {
+          width: 100%;
+          height: 300px;
+          object-fit: cover;
+          border-radius: 0.5rem;
+      }
+
+      .reasons-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+          gap: 2rem;
+          max-width: 1200px;
+          margin: 0 auto;
+      }
+
+      .reason-card {
+          background: white;
+          padding: 1.5rem;
+          border-radius: 0.5rem;
+          box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      }
+
+      .reason-card h3 {
+          color: var(--secondary-color);
+          margin: 0 0 1rem;
+          font-size: 1.25rem;
+      }
+
+      .testimonials-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+          gap: 2rem;
+          max-width: 1200px;
+          margin: 0 auto;
+      }
+
+      .testimonial-card {
+          background: white;
+          padding: 1.5rem;
+          border-radius: 0.5rem;
+          box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      }
+
+      .testimonial-text {
+          font-style: italic;
+          margin-bottom: 1rem;
+      }
+
+      .testimonial-author {
+          font-weight: 600;
+          color: var(--secondary-color);
+      }
+
+      .contact-section {
+          display: grid;
+          grid-template-columns: 1fr;
+          gap: 2rem;
+          max-width: 1200px;
+          margin: 0 auto;
+      }
+
+      @media (min-width: 768px) {
+          .contact-section {
+              grid-template-columns: 1fr 1fr;
+          }
+      }
+
+      .contact-info {
+          display: flex;
+          flex-direction: column;
+          gap: 1.5rem;
+      }
+
+      .contact-item {
+          display: flex;
+          align-items: flex-start;
+          gap: 1rem;
+      }
+
+      .contact-icon {
+          color: var(--secondary-color);
+          width: 1.5rem;
+          height: 1.5rem;
+      }
+
+      .footer {
+          background: #1a1a1a;
+          color: white;
+          text-align: center;
+          padding: 1rem;
+      }
+
+      .footer a {
+          color: white;
+          text-decoration: none;
+      }
+
+      .footer a:hover {
+          color: #e5e5e5;
+      }
+
+      @media (max-width: 640px) {
+        body {
+          font-size: 16px;
+        }
+
+        .hero h1 {
+          font-size: 2rem;
+        }
+
+        .hero-subtitle {
+          font-size: 1.25rem;
+        }
+
+        .section {
+          padding: 2rem 1rem;
+        }
+
+        .section-title {
+          font-size: 1.75rem;
+        }
+
+        .feature-card,
+        .reason-card,
+        .testimonial-card {
+          padding: 1rem;
+        }
+
+        .hero-buttons {
+          flex-direction: column;
+          gap: 1rem;
+        }
+
+        .hero-buttons .btn {
+          width: 100%;
+        }
+
+        .header-buttons {
+          gap: 0.5rem;
+        }
+
+        .header-buttons .btn {
+          padding: 0.5rem;
+          font-size: 0.875rem;
+        }
+      }
+
+     /* Estilos para el slider */
+    .slider-container {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+        border-radius: 0.5rem;
+    }
+
+    /* En pantallas pequeñas, mantenemos el aspect ratio de 16:9 */
+    .slider-container {
+        padding-bottom: 56.25%; /* 16:9 */
+        height: 0; /* Necesario para que el padding-bottom funcione */
+    }
+
+    /* En pantallas grandes (>= 768px), hacemos el contenedor cuadrado */
+    @media (min-width: 768px) {
+        .slider-container {
+            padding-bottom: 100%; /* Cuadrado */
+            /* Opcional: Si quieres un alto máximo, puedes usar max-height */
+            /* max-height: 500px; */ /* Ajusta este valor según tus necesidades */
+        }
+    }
+
+      .slider-slide {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        transition: opacity 0.5s ease-in-out;
+      }
+
+      .slider-slide.active {
+        opacity: 1;
+      }
+
+      .slider-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* Esto asegura que las imágenes cubran el contenedor */
+      }
+
+      .slider-button {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: rgba(0, 0, 0, 0.5);
+        color: white;
+        border: none;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: background-color 0.3s;
+      }
+
+      .slider-button:hover {
+        background: rgba(0, 0, 0, 0.75);
+      }
+
+      .slider-prev {
+        left: 10px;
+      }
+
+      .slider-next {
+        right: 10px;
+      }
+
+      .slider-dots {
+        position: absolute;
+        bottom: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 8px;
+      }
+
+      .slider-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.5);
+        cursor: pointer;
+      }
+
+      .slider-dot.active {
+        background: white;
+        width: 16px;
+        border-radius: 4px;
+      }
+
+      .maps-container {
+        width: 100%;
+        height: 400px;
+        border-radius: 0.5rem;
+        overflow: hidden;
+        margin-top: 2rem;
+      }
+
+      .maps-container iframe {
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+	</style>
+</head>
+<body>
+<header class="header">
+<div class="container" style="display: flex; justify-content: space-between; align-items: center;">
+<div class="logo"><img alt="Logo del Dr. Guido Díaz Ortega" height="40" loading="lazy" src="https://drguidodiazortega.com/imagenes/logo.jpg" /></div>
+
+<div class="header-buttons"><a class="btn btn-primary" href="https://api.whatsapp.com/send/?phone=593999076715&amp;text&amp;type=phone_number&amp;app_absent=0" rel="noopener noreferrer" target="_blank">WhatsApp </a> <a class="btn btn-primary" href="https://www.facebook.com/sharer/sharer.php?u=https://drguidodiazortega.com/"> Compartir </a></div>
+</div>
+</header>
+
+<main>
+<section class="hero">
+<div class="profile-image"><img alt="Retrato profesional del Dr. Guido Díaz Ortega, experto en Ortopedia y Traumatología con 20 años de experiencia." height="192" loading="lazy" src="https://drguidodiazortega.com/imagenes/fotodeperfilguidodiaz.jpg" width="192" /></div>
+
+<h1>Dr. Guido D&iacute;az Ortega</h1>
+
+<p class="hero-subtitle">Di Adi&oacute;s al Dolor y Recupera Tu Movilidad! 💪</p>
+
+<div class="hero-buttons"><a class="btn btn-primary" href="https://api.whatsapp.com/send/?phone=593999076715&amp;text&amp;type=phone_number&amp;app_absent=0">Reserva tu cita </a> <a class="btn btn-primary" href="https://drguidodiazortega.com/IMAGENES/contacts-Guido.vcf"> Agregar Contacto </a></div>
+</section>
+
+<section class="section">
+<div class="container">
+<img src="https://drguidodiazortega.com/imagenes/Logo%20Cuadrado.jpg" alt="Logo Dr. Guido Díaz Ortega" style="display: block; max-width: 200px; margin: 20px auto 30px;" class="section-logo">
+<h2 class="section-title">Características Destacadas</h2>
+
+<div class="features-grid">
+<div class="feature-card">
+<h3>200+</h3>
+
+<p>Cirug&iacute;as de pr&oacute;tesis de cadera y rodilla.</p>
+</div>
+
+<div class="feature-card">
+<h3>300+</h3>
+
+<p>Artroscopias de rodilla para lesiones articulares.</p>
+</div>
+
+<div class="feature-card">
+<h3>300+</h3>
+
+<p>Cirug&iacute;as avanzadas de tobillo y pie.</p>
+</div>
+
+<div class="feature-card">
+<h3>Atenci&oacute;n de punta</h3>
+
+<p>Lubricaci&oacute;n articular con &aacute;cido hialur&oacute;nico.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" style="background-color: #f8f9fa;">
+<div class="container">
+<div class="video-wrapper">
+<div class="video-container" onclick="loadYouTubeVideo()"><img alt="Vista previa del video" class="video-thumbnail" src="https://drguidodiazortega.com/imagenes/operando.jpg" />
+<div class="play-button"></div>
+</div>
+</div>
+</div>
+</section>
+<style type="text/css">/* Estilos base responsivos */
+.video-wrapper {
+    max-width: 1000px; /* Ajusta según tu diseño */
+    margin: 0 auto;
+}
+
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%; /* Relación 16:9 */
+    height: 0;
+    overflow: hidden;
+    cursor: pointer;
+    background: #000;
+    border-radius: 12px; /* Opcional */
+}
+
+.video-thumbnail {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.9;
+    transition: opacity 0.3s;
+}
+
+.video-container:hover .video-thumbnail {
+    opacity: 0.7;
+}
+
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 70px;
+    height: 70px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    transition: transform 0.3s;
+}
+
+.play-button::after {
+    content: '';
+    position: absolute;
+    left: 52%;
+    top: 50%;
+    transform: translate(-40%, -50%);
+    border-style: solid;
+    border-width: 15px 0 15px 25px;
+    border-color: transparent transparent transparent #ff0000;
+}
+
+/* Mobile-first approach */
+@media (max-width: 768px) {
+    .video-container {
+        border-radius: 8px; /* Menos redondeo en móviles */
+    }
+    
+    .play-button {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .play-button::after {
+        border-width: 10px 0 10px 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .video-container {
+        margin: 0 -15px; /* Ajuste para pantallas muy pequeñas */
+    }
+}
+</style>
+<script>
+function loadYouTubeVideo() {
+    const container = document.querySelector('.video-container');
+    const iframe = document.createElement('iframe');
+    
+    iframe.src = "https://www.youtube.com/embed/bXxePF2S-Sw?autoplay=1";
+    iframe.setAttribute('allow', 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture');
+    iframe.setAttribute('allowfullscreen', '');
+    iframe.style.position = 'absolute';
+    iframe.style.top = '0';
+    iframe.style.left = '0';
+    iframe.style.width = '100%';
+    iframe.style.height = '100%';
+    iframe.style.border = 'none';
+    
+    container.innerHTML = '';
+    container.appendChild(iframe);
+}
+</script>
+<section class="section" style="background-color: #ffffff;">
+<div class="container">
+<h2 class="section-title">Proceso de Consulta</h2>
+
+<div class="process-grid">
+<div class="process-steps">
+<div class="process-step">
+<div class="step-number">1</div>
+
+<div>
+<h3>Reserva tu Cita 📞</h3>
+
+<p>F&aacute;cil y r&aacute;pido. Cont&aacute;ctanos al 0999076715 para agendar tu consulta y dar el primer paso hacia una vida sin dolor. Realizamos consultas a <strong>Domicilio y Telemedicina</strong></p>
+</div>
+</div>
+
+<div class="process-step">
+<div class="step-number">2</div>
+
+<div>
+<h3>Evaluaci&oacute;n Personalizada 🩺</h3>
+
+<p>El Dr. D&iacute;az Ortega realizar&aacute; una evaluaci&oacute;n integral para obtener un diagn&oacute;stico preciso y adaptado a tus necesidades.</p>
+</div>
+</div>
+
+<div class="process-step">
+<div class="step-number">3</div>
+
+<div>
+<h3>Tratamiento Especializado 💡</h3>
+
+<p>Accede a opciones innovadoras y avanzadas en Ortopedia y Traumatolog&iacute;a, dise&ntilde;adas para aliviar tu dolor y recuperar tu movilidad.</p>
+</div>
+</div>
+</div>
+
+<div class="slider-container">
+<div class="slider-slide active"><img alt="Proceso 1" class="slider-image" loading="lazy" src="https://drguidodiazortega.com/imagenes/juntoaequipos.jpg" /></div>
+
+<div class="slider-slide"><img alt="Proceso 2" class="slider-image" loading="lazy" src="https://drguidodiazortega.com/imagenes/operandoperfil.jpg" /></div>
+
+<div class="slider-slide"><img alt="Proceso 3" class="slider-image" loading="lazy" src="https://drguidodiazortega.com/imagenes/operandojuntoaequipomedico.jpg" /></div>
+<button class="slider-button slider-prev" onclick="prevSlide()">❮</button><button class="slider-button slider-next" onclick="nextSlide()">❯</button>
+
+<div class="slider-dots"></div>
+</div>
+<script>
+                    let currentSlide = 0;
+                    const slides = document.querySelectorAll('.slider-slide');
+                    const dots = document.querySelectorAll('.slider-dot');
+
+                    function showSlide(n) {
+                        slides.forEach(slide => slide.classList.remove('active'));
+                        dots.forEach(dot => dot.classList.remove('active'));
+                        slides[n].classList.add('active');
+                        dots[n].classList.add('active');
+                        currentSlide = n;
+                    }
+
+                    function nextSlide() {
+                        showSlide((currentSlide + 1) % slides.length);
+                    }
+
+                    function prevSlide() {
+                        showSlide((currentSlide - 1 + slides.length) % slides.length);
+                    }
+
+                    function goToSlide(n) {
+                        showSlide(n);
+                    }
+
+                    // Eliminamos el auto avance, ya que causaba problemas.
+                    // setInterval(nextSlide, 5000);
+                </script></div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<img src="https://drguidodiazortega.com/imagenes/Logo%20Cuadrado.jpg" alt="Logo Dr. Guido Díaz Ortega" style="display: block; max-width: 200px; margin: 20px auto 30px;" class="section-logo">
+<h2 class="section-title">&iquest;Por que elegir nuestros servicios?</h2>
+
+<div class="reasons-grid">
+<div class="reason-card">
+<h3>Experiencia Comprobada 🎓</h3>
+
+<p>M&aacute;s de 20 a&ntilde;os en Ortopedia y Traumatolog&iacute;a, con cientos de casos exitosos y testimonios que respaldan nuestra calidad m&eacute;dica.</p>
+</div>
+
+<div class="reason-card">
+<h3>Tecnolog&iacute;a de Vanguardia 🔬</h3>
+
+<p>Aplicamos t&eacute;cnicas modernas y equipos de &uacute;ltima generaci&oacute;n para garantizar precisi&oacute;n y seguridad en cada procedimiento.</p>
+</div>
+
+<div class="reason-card">
+<h3>Cobertura Nacional 🌎</h3>
+
+<p>Brindamos atenci&oacute;n en Quito, Guayaquil y Loja, acercando la excelencia m&eacute;dica a todo el pa&iacute;s. Trabajamos con todos los seguros&nbsp; m&eacute;dicos , descuentos especiales para personas de la tercera edad y discapacitados</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" style="background-color: #f8f9fa;">
+<div class="container">
+<h2 class="section-title">Testimonios</h2>
+
+<div class="testimonials-grid">
+<div class="testimonial-card">
+<p class="testimonial-text" style="text-align: center;">&quot;Un excelente m&eacute;dico, tiene mucha paciencia para tratar a adultos mayores.&quot;&nbsp;</p>
+
+<p class="testimonial-author" style="text-align: center;">Karina S&aacute;nchez Lozano</p>
+
+<p class="testimonial-author" style="text-align: center;"></p>
+
+<p class="testimonial-text" style="text-align: center;">&quot;Excelente profesional y gran ser humano, recomendado 100%.&quot; 💙&quot;</p>
+
+<p class="testimonial-author" style="text-align: center;">Jhonny W Le&oacute;n B</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2 class="section-title">Contacto</h2>
+
+<div class="contact-section">
+<div class="contact-info">
+<div class="contact-item"><svg class="contact-icon" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"> <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path> </svg>
+
+<p>📅 Lunes a Domingo Previa Cita&nbsp;</p>
+</div>
+
+<div class="contact-item"><svg class="contact-icon" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"> <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path> <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path> </svg>
+
+<p>🏥 Direcci&oacute;n:</p>
+
+<p><strong>Quito norte:</strong><br />
+Cl&iacute;nica Los Pinos (sector parque Bicentenario)<br />
+<strong>Quito sur:&nbsp;</strong>Cl&iacute;nica Novasalud / cl&iacute;nica Panamericana (sector VILLAFLORA)</p>
+
+<p><strong>Guayaquil:</strong>&nbsp;<br />
+&Aacute;gora Medical Center : 5to piso oficina C-7 junto al Omnihospital&nbsp;<br />
+<strong>Loja:</strong><br />
+Cl&iacute;nica Abenda&ntilde;o</p>
+</div>
+
+<div class="contact-item"><svg class="contact-icon" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"> <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path> </svg>
+
+<p>📱 Tel&eacute;fono / WhatsApp: 0999076715 📧 Email: guidodiazortega@hotmail.com</p>
+</div>
+</div>
+<a class="btn btn-primary" href="https://maps.app.goo.gl/oFZWJJd8Uavccx1o7?g_st=iwb" rel="noopener noreferrer" style="background-color: var(--primary-color); display: inline-flex; align-items: center; margin-bottom: 1rem;  padding: 0.5rem 1rem; min-width: 200px; justify-content: center;" target="_blank"><svg class="contact-icon" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"> <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path> <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path> </svg> <span style="margin-left: 0.5rem;">Ubicaci&oacute;n</span> </a>
+
+<form action="contact.php" class="contact-form" method="POST">
+<div style="margin-bottom: 1rem;"><label for="name" style="display: block; margin-bottom: 0.5rem;">Nombre</label> <input id="name" name="name" required="" style="width: 100%; padding: 0.5rem; border: 1px solid #ddd; border-radius: 0.25rem;" type="text" /></div>
+
+<div style="margin-bottom: 1rem;"><label for="email" style="display: block; margin-bottom: 0.5rem;">Email</label> <input id="email" name="email" required="" style="width: 100%; padding: 0.5rem; border: 1px solid #ddd; border-radius: 0.25rem;" type="email" /></div>
+
+<div style="margin-bottom: 1rem;"><label for="message" style="display: block; margin-bottom: 0.5rem;">Mensaje</label><textarea id="message" name="message" required="" rows="4" style="width: 100%; padding: 0.5rem; border: 1px solid #ddd; border-radius: 0.25rem;"></textarea></div>
+<button class="btn btn-primary" style="width: 100%;" type="submit">Enviar mensaje</button></form>
+</div>
+</div>
+</section>
+
+<footer class="footer">
+<p>Dise&ntilde;ado por <a href="https://cesarreyesjaramillo.com" rel="noopener noreferrer" style="color: white; text-decoration: none;" target="_blank"> Automatizo Tu Negocio </a></p>
+</footer>
+</main>
+</body>
+</html>

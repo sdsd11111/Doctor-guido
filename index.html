@@ -1,0 +1,1990 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="Dr. Guido Díaz Ortega, especialista en Ortopedia y Traumatología. 20 años aliviando el dolor con tratamientos avanzados. ¡Agenda tu cita hoy!">
+    <meta property="og:title" content="Dr. Guido Díaz Ortega">
+    <meta property="og:description" content="Dr. Guido Díaz Ortega, especialista en Ortopedia y Traumatología. 20 años aliviando el dolor con tratamientos avanzados. ¡Agenda tu cita hoy!">
+    <meta property="og:image" content="https://drguidodiazortega.com/imagenes/fotodeperfilguidodiaz.jpg">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dr. Guido Díaz Ortega">
+    <meta name="twitter:description" content="Dr. Guido Díaz Ortega, especialista en Ortopedia y Traumatología. 20 años aliviando el dolor con tratamientos avanzados. ¡Agenda tu cita hoy!">
+    <meta name="twitter:image" content="https://drguidodiazortega.com/imagenes/fotodeperfilguidodiaz.jpg">
+    <title>Dr. Guido D&iacute;az Ortega</title>
+    <link href="https://drguidodiazortega.com/imagenes/favicon40x40.jpg" rel="icon" type="image/jpeg" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Add Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" />
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script>
+    // Initialize Swiper sliders
+    document.addEventListener('DOMContentLoaded', function() {
+        // Especialidades Slider
+        if (document.querySelector('.especialidades-slider')) {
+            new Swiper('.especialidades-slider', {
+                slidesPerView: 1.1,
+                spaceBetween: 15,
+                loop: true,
+                centeredSlides: true,
+                pagination: {
+                    el: '.especialidades-slider .swiper-pagination',
+                    clickable: true,
+                    dynamicBullets: true,
+                },
+                navigation: false,
+                breakpoints: {
+                    480: {
+                        slidesPerView: 1.5,
+                        spaceBetween: 20,
+                        centeredSlides: false,
+                    },
+                    640: {
+                        slidesPerView: 2.1,
+                        spaceBetween: 20,
+                        centeredSlides: false,
+                    },
+                    768: {
+                        slidesPerView: 2.5,
+                        spaceBetween: 20,
+                        centeredSlides: false,
+                    },
+                    1024: {
+                        slidesPerView: 3,
+                        spaceBetween: 25,
+                        centeredSlides: false,
+                    },
+                }
+            });
+        }
+
+        // Gallery Slider (Proceso de Consulta)
+        if (document.querySelector('.gallery-slider')) {
+            new Swiper('.gallery-slider', {
+                slidesPerView: 1.1,
+                spaceBetween: 15,
+                loop: true,
+                centeredSlides: true,
+                autoplay: {
+                    delay: 3000,
+                    disableOnInteraction: false,
+                },
+                pagination: {
+                    el: '.gallery-slider .swiper-pagination',
+                    clickable: true,
+                    dynamicBullets: true,
+                },
+                navigation: false, // Remove navigation arrows
+                breakpoints: {
+                    480: {
+                        slidesPerView: 1.5,
+                        spaceBetween: 20,
+                        centeredSlides: false,
+                    },
+                    768: {
+                        slidesPerView: 2.2,
+                        spaceBetween: 20,
+                        centeredSlides: false,
+                    },
+                    1024: {
+                        slidesPerView: 3,
+                        spaceBetween: 25,
+                        centeredSlides: false,
+                    },
+                },
+                // Enable smooth continuous swiping
+                speed: 800,
+                grabCursor: true,
+                watchSlidesProgress: true,
+                watchSlidesVisibility: true,
+                slideToClickedSlide: true
+            });
+        }
+
+        // Process Steps Slider
+        if (document.querySelector('.process-slider')) {
+            new Swiper('.process-slider', {
+                slidesPerView: 1.1,
+                spaceBetween: 15,
+                loop: true,
+                centeredSlides: true,
+                pagination: {
+                    el: '.process-slider .swiper-pagination',
+                    clickable: true,
+                    dynamicBullets: true,
+                },
+                navigation: false, // Remove navigation arrows
+                breakpoints: {
+                    480: {
+                        slidesPerView: 1.3,
+                        spaceBetween: 20,
+                        centeredSlides: false,
+                    },
+                    640: {
+                        slidesPerView: 1.8,
+                        spaceBetween: 20,
+                        centeredSlides: false,
+                    },
+                    768: {
+                        slidesPerView: 2.2,
+                        spaceBetween: 20,
+                        centeredSlides: false,
+                    },
+                    1024: {
+                        slidesPerView: 3,
+                        spaceBetween: 25,
+                        centeredSlides: false,
+                    },
+                },
+                // Enable smooth continuous swiping
+                speed: 800,
+                grabCursor: true,
+                watchSlidesProgress: true,
+                watchSlidesVisibility: true,
+                slideToClickedSlide: true
+            });
+        }
+
+        // Benefits Slider
+        if (document.querySelector('.benefits-slider')) {
+            new Swiper('.benefits-slider', {
+                slidesPerView: 1.1,
+                spaceBetween: 15,
+                loop: true,
+                centeredSlides: true,
+                autoplay: {
+                    delay: 4000,
+                    disableOnInteraction: false,
+                },
+                pagination: {
+                    el: '.benefits-slider .swiper-pagination',
+                    clickable: true,
+                    dynamicBullets: true,
+                },
+                navigation: false, // Remove navigation arrows
+                breakpoints: {
+                    480: {
+                        slidesPerView: 1.5,
+                        spaceBetween: 20,
+                        centeredSlides: false,
+                    },
+                    640: {
+                        slidesPerView: 2.1,
+                        spaceBetween: 20,
+                        centeredSlides: false,
+                    },
+                    768: {
+                        slidesPerView: 2.5,
+                        spaceBetween: 20,
+                        centeredSlides: false,
+                    },
+                    1024: {
+                        slidesPerView: 3,
+                        spaceBetween: 25,
+                        centeredSlides: false,
+                    },
+                }
+            });
+        }
+    });
+    </script>
+    <script src="assets/js/main.js"></script>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/sections.css">
+    <style>
+    /* Responsive display helpers */
+    .mobile-only {
+        display: none;
+    }
+    
+    @media (max-width: 768px) {
+        .mobile-only {
+            display: block;
+        }
+        .desktop-only {
+            display: none;
+        }
+        
+        /* Contact section responsive */
+        .contact-grid {
+            grid-template-columns: 1fr !important;
+            gap: 25px !important;
+        }
+        
+        .contact-card {
+            padding: 20px 15px !important;
+        }
+        
+        .contact-form {
+            padding: 20px 15px !important;
+        }
+        
+        /* Form elements */
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        select,
+        textarea {
+            font-size: 16px !important; /* Prevents zoom on focus in mobile */
+        }
+        
+        /* Adjust button size for mobile */
+        .btn-primary {
+            width: 100% !important;
+            max-width: none !important;
+            padding: 15px 20px !important;
+        }
+    }
+    
+    /* Custom Swiper styles */
+    .swiper {
+        width: 100%;
+        padding: 20px 0;
+        overflow: visible;
+    }
+    
+    .swiper-slide {
+        height: auto;
+        display: flex;
+        justify-content: center;
+        align-items: stretch;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+    
+    /* Card styles for sliders */
+    .feature-card, 
+    .benefit-card, 
+    .process-item {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        padding: 20px;
+        margin: 0;
+        transition: transform 0.3s ease;
+        box-sizing: border-box;
+    }
+    
+    .feature-card .feature-icon,
+    .benefit-card .benefit-icon,
+    .process-item .process-icon {
+        margin-bottom: 15px;
+        color: var(--accent-color);
+        font-size: 2rem;
+    }
+    
+    .feature-card h3, 
+    .benefit-card h3, 
+    .process-item h3 {
+        color: var(--primary-color);
+        margin: 10px 0;
+        font-size: 1.2rem;
+    }
+    
+    .feature-card p,
+    .benefit-card p,
+    .process-item p {
+        color: #555;
+        line-height: 1.5;
+        margin-bottom: 15px;
+        flex-grow: 1;
+    }
+    
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+        .swiper {
+            padding: 5px 0 25px;
+        }
+        
+        .swiper-button-next,
+        .swiper-button-prev {
+            display: none;
+        }
+        
+        .swiper-pagination {
+            bottom: 5px;
+        }
+        
+        .swiper-slide {
+            padding: 5px;
+        }
+        
+        .feature-card, 
+        .benefit-card, 
+        .process-item {
+            padding: 15px 12px;
+            margin: 0;
+            height: 100%;
+        }
+        
+        .feature-card h3, 
+        .benefit-card h3, 
+        .process-item h3 {
+            font-size: 1.1rem;
+            margin: 8px 0;
+        }
+        
+        .feature-card p,
+        .benefit-card p,
+        .process-item p {
+            font-size: 0.9rem;
+            margin-bottom: 12px;
+        }
+        
+        .feature-card .feature-icon,
+        .benefit-card .benefit-icon,
+        .process-item .process-icon {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+    }
+    .swiper-slide {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 15px;
+    }
+    .swiper-button-next,
+    .swiper-button-prev {
+        color: var(--accent-color);
+    }
+    .swiper-pagination-bullet-active {
+        background: var(--accent-color);
+    }
+    </style>
+    <style type="text/css">
+    @charset "UTF-8";
+    :root {
+          --primary-color: #0b0054;
+          --secondary-color: #0b0054;
+          --accent-color: #0b0054;
+          --text-color: #333;
+          --light-bg: #f8f9fa;
+          --white: #ffffff;
+          --transition: all 0.3s ease;
+          --shadow: 0 4px 6px rgba(0,0,0,0.1);
+          --border-radius: 8px;
+      }
+      
+      html, body {
+          margin: 0;
+          padding: 0;
+          height: 100%;
+      }
+
+      body {
+          margin: 0;
+          padding: 0;
+          font-family: 'Montserrat', sans-serif;
+          line-height: 1.6;
+          color: var(--text-color);
+          background-color: var(--white);
+          padding-top: 80px;
+          display: flex;
+          flex-direction: column;
+          min-height: 100vh;
+      }
+
+      main {
+          flex: 1 0 auto;
+          width: 100%;
+      }
+
+      .footer {
+          flex-shrink: 0;
+          width: 100%;
+          margin-top: auto;
+      }
+      
+      html, body {
+          margin: 0;
+          padding: 0;
+          height: 100%;
+      }
+
+      .container {
+          width: 100%;
+          padding: 0 20px;
+          margin: 0 auto;
+          max-width: 1200px;
+      }
+
+      /* Header Styles */
+      .header {
+          position: fixed;
+          top: 0;
+          left: 0;
+          right: 0;
+          background-color: var(--white);
+          box-shadow: var(--shadow);
+          z-index: 1000;
+          padding: 15px 0;
+          transition: var(--transition);
+      }
+
+      .header .container {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+      }
+
+      .logo img {
+          height: 50px;
+          width: auto;
+      }
+
+      /* Navigation */
+      .main-nav ul {
+          display: flex;
+          list-style: none;
+          margin: 0;
+          padding: 0;
+      }
+
+      .main-nav li {
+          margin: 0 15px;
+      }
+
+      .main-nav a {
+          color: var(--text-color);
+          text-decoration: none;
+          font-weight: 500;
+          transition: var(--transition);
+          position: relative;
+      }
+
+      .main-nav a:hover,
+      .main-nav a:focus {
+          color: var(--accent-color);
+      }
+
+      .main-nav a::after {
+          content: '';
+          position: absolute;
+          width: 0;
+          height: 2px;
+          background: var(--accent-color);
+          bottom: -5px;
+          left: 0;
+          transition: var(--transition);
+      }
+
+      .main-nav a:hover::after {
+          width: 100%;
+      }
+
+      /* Buttons */
+      .btn {
+          display: inline-block;
+          padding: 12px 24px;
+          border-radius: 50px;
+          font-weight: 600;
+          text-decoration: none;
+          text-align: center;
+          cursor: pointer;
+          transition: var(--transition);
+          border: none;
+      }
+
+      .btn-primary {
+          background-color: var(--accent-color);
+          color: white;
+      }
+
+      .btn-primary:hover {
+          background-color: #0077a3;
+          transform: translateY(-2px);
+          box-shadow: 0 4px 12px rgba(0, 153, 204, 0.3);
+      }
+
+      /* Hero Section */
+      .hero {
+          padding: 120px 0 100px;
+          background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+          text-align: center;
+          position: relative;
+          overflow: hidden;
+      }
+
+      .hero::before {
+          content: '';
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          background: url('https://drguidodiazortega.com/imagenes/pattern.png') repeat;
+          opacity: 0.05;
+          z-index: 0;
+      }
+
+      .hero .container {
+          position: relative;
+          z-index: 1;
+      }
+
+      .hero h1 {
+          font-size: 3rem;
+          color: var(--primary-color);
+          margin-bottom: 20px;
+      }
+
+      .hero p {
+          font-size: 1.25rem;
+          color: var(--text-color);
+          max-width: 700px;
+          margin: 0 auto 40px;
+      }
+
+      /* Sections */
+      .section {
+          padding: 100px 0;
+          position: relative;
+          overflow: hidden;
+      }
+
+      .bg-light {
+          background-color: #f9f9f9;
+      }
+
+      .section-title {
+          text-align: center;
+          font-size: 2.5rem;
+          color: var(--primary-color);
+          margin-bottom: 60px;
+          position: relative;
+      }
+
+      .section-title::after {
+          content: '';
+          display: block;
+          width: 80px;
+          height: 4px;
+          background: var(--accent-color);
+          margin: 20px auto 0;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 768px) {
+          .header .container {
+              flex-direction: column;
+              padding: 10px;
+          }
+          
+          .main-nav {
+              margin: 20px 0;
+          }
+          
+          .main-nav ul {
+              flex-direction: column;
+              text-align: center;
+          }
+          
+          .main-nav li {
+              margin: 10px 0;
+          }
+          
+          .hero h1 {
+              font-size: 2.2rem;
+          }
+          
+          .section {
+              padding: 60px 0;
+          }
+      }
+      /* Profile Image */
+      .profile-image {
+          width: 200px;
+          height: 200px;
+          border-radius: 50%;
+          margin: 0 auto 30px;
+          border: 5px solid var(--white);
+          box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+          overflow: hidden;
+      }
+
+      .profile-img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+      }
+
+      .hero h1 {
+          font-size: 2.8rem;
+          color: var(--primary-color);
+          margin-bottom: 15px;
+      }
+
+      .specialty {
+          font-size: 1.5rem;
+          color: var(--accent-color);
+          margin-bottom: 15px;
+          font-weight: 500;
+      }
+
+      .experience {
+          font-size: 1.1rem;
+          color: var(--text-color);
+          max-width: 600px;
+          margin: 0 auto 30px;
+      }
+
+      .hero-buttons {
+          display: flex;
+          gap: 15px;
+          justify-content: center;
+          flex-wrap: wrap;
+      }
+
+      .btn-secondary {
+          background-color: transparent;
+          color: var(--accent-color);
+          border: 2px solid var(--accent-color);
+          transition: var(--transition);
+      }
+
+      .btn-secondary:hover {
+          background-color: rgba(0, 153, 204, 0.1);
+          transform: translateY(-2px);
+          box-shadow: 0 4px 12px rgba(0, 153, 204, 0.2);
+      }
+
+      .btn-outline {
+          background-color: transparent;
+          color: var(--white);
+          border: 2px solid var(--white);
+      }
+
+      .btn-outline:hover {
+          background-color: rgba(255, 255, 255, 0.1);
+          transform: translateY(-2px);
+      }
+
+      /* Especialidades Section */
+      .section-subtitle {
+          text-align: center;
+          color: var(--text-color);
+          max-width: 700px;
+          margin: 0 auto 50px;
+          font-size: 1.1rem;
+          line-height: 1.6;
+      }
+
+      .features-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+          gap: 30px;
+          margin-top: 40px;
+      }
+
+      .feature-card {
+          background: var(--white);
+          border-radius: var(--border-radius);
+          padding: 30px;
+          box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+          transition: var(--transition);
+          border: 1px solid rgba(0,0,0,0.05);
+          height: 100%;
+          display: flex;
+          flex-direction: column;
+          position: relative;
+          overflow: hidden;
+      }
+
+      .feature-card::before {
+          content: '';
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 4px;
+          background: var(--accent-color);
+          transform: scaleX(0);
+          transition: transform 0.3s ease;
+      }
+
+      .feature-card:hover::before {
+          transform: scaleX(1);
+      }
+
+      .feature-card:hover {
+          transform: translateY(-10px);
+          box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+      }
+
+      .feature-icon {
+          width: 70px;
+          height: 70px;
+          background: rgba(0, 153, 204, 0.1);
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-bottom: 20px;
+          color: var(--accent-color);
+          font-size: 1.8rem;
+          transition: var(--transition);
+      }
+
+      .feature-card:hover .feature-icon {
+          background: var(--accent-color);
+          color: white;
+          transform: rotateY(180deg);
+      }
+
+      .feature-card h3 {
+          color: var(--primary-color);
+          margin: 0 0 15px;
+          font-size: 1.4rem;
+      }
+
+      .feature-card p {
+          color: #666;
+          margin-bottom: 20px;
+          flex-grow: 1;
+      }
+
+      .feature-link {
+          color: var(--accent-color);
+          text-decoration: none;
+          font-weight: 600;
+          display: inline-flex;
+          align-items: center;
+          transition: var(--transition);
+      }
+
+      .feature-link i {
+          margin-left: 8px;
+          transition: var(--transition);
+      }
+
+      .feature-link:hover {
+          color: #0077a3;
+      }
+
+      .feature-link:hover i {
+          transform: translateX(5px);
+      }
+
+      /* About Section */
+      .about-grid {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 50px;
+          align-items: center;
+      }
+
+      .about-content {
+          padding-right: 30px;
+      }
+
+      .about-text h3 {
+          color: var(--primary-color);
+          margin: 25px 0 15px;
+          font-size: 1.5rem;
+      }
+
+      .about-text h3:first-child {
+          margin-top: 0;
+      }
+
+      .about-text p {
+          color: #555;
+          line-height: 1.7;
+          margin-bottom: 20px;
+      }
+
+      .experience-list {
+          list-style: none;
+          padding: 0;
+          margin: 30px 0;
+      }
+
+      .experience-list li {
+          display: flex;
+          margin-bottom: 25px;
+          position: relative;
+          padding-left: 45px;
+      }
+
+      .experience-list li i {
+          position: absolute;
+          left: 0;
+          top: 5px;
+          width: 30px;
+          height: 30px;
+          background: rgba(0, 153, 204, 0.1);
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          color: var(--accent-color);
+          font-size: 14px;
+      }
+
+      .experience-list h4 {
+          margin: 0 0 5px;
+          color: var(--primary-color);
+          font-size: 1.1rem;
+      }
+
+      .experience-list p {
+          margin: 0 0 5px;
+          color: #666;
+          font-size: 0.95rem;
+      }
+
+      .experience-list .date {
+          display: inline-block;
+          background: rgba(0, 153, 204, 0.1);
+          color: var(--accent-color);
+          padding: 2px 10px;
+          border-radius: 20px;
+          font-size: 0.8rem;
+          font-weight: 500;
+          margin-top: 5px;
+      }
+
+      .about-image {
+          position: relative;
+          text-align: center;
+      }
+
+      .image-container {
+          position: relative;
+          display: inline-block;
+          max-width: 100%;
+      }
+
+      .doctor-image {
+          width: 100%;
+          max-width: 400px;
+          border-radius: var(--border-radius);
+          box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      }
+
+      .experience-badge {
+          position: absolute;
+          bottom: -20px;
+          right: -20px;
+          background: var(--accent-color);
+          color: white;
+          padding: 15px 20px;
+          border-radius: var(--border-radius);
+          text-align: center;
+          box-shadow: 0 5px 15px rgba(0, 153, 204, 0.3);
+          animation: pulse 2s infinite;
+      }
+
+      .experience-badge .years {
+          display: block;
+          font-size: 2rem;
+          font-weight: 700;
+          line-height: 1;
+      }
+
+      .experience-badge .text {
+          font-size: 0.9rem;
+          opacity: 0.9;
+      }
+
+      .cta-buttons {
+          display: flex;
+          gap: 15px;
+          margin-top: 30px;
+          flex-wrap: wrap;
+      }
+
+      @keyframes pulse {
+          0% { transform: scale(1); }
+          50% { transform: scale(1.05); }
+          100% { transform: scale(1); }
+      }
+
+      /* Responsive Adjustments for Features */
+      @media (max-width: 1024px) {
+          .features-grid {
+              grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+              gap: 20px;
+          }
+          
+          .testimonial-card {
+              padding: 20px;
+          }
+          
+          .testimonial-text {
+              padding: 0 10px;
+              font-size: 0.95rem;
+          }
+          
+          .testimonial-slider {
+              padding: 0 20px;
+          }
+      }
+      
+      @media (max-width: 768px) {
+          .testimonial-slider {
+              margin: 0 -15px;
+          }
+          
+          .testimonial-card {
+              padding: 20px 15px;
+              margin: 10px 0;
+          }
+          
+          .testimonial-text {
+              font-size: 0.9rem;
+              padding: 0 5px;
+          }
+          
+          .author-avatar {
+              width: 50px;
+              height: 50px;
+          }
+          
+          .slider-controls {
+              margin-top: 20px;
+          }
+          
+          .hero h1 {
+              font-size: 2.2rem;
+          }
+          
+          .specialty {
+              font-size: 1.3rem;
+          }
+          
+          .experience {
+              font-size: 1rem;
+          }
+      }
+      
+      @media (max-width: 768px) {
+          .header .container {
+              display: flex;
+              flex-direction: row;
+              justify-content: space-between;
+              align-items: center;
+              padding: 10px 15px;
+              max-width: 100%;
+          }
+          
+          .header .logo {
+              margin: 0;
+              order: 1;
+              display: flex;
+              align-items: center;
+          }
+          
+          .header .logo .desktop-logo {
+              display: none;
+          }
+          
+          .header .logo .mobile-logo {
+              display: block !important;
+              max-height: 40px;
+              width: auto;
+          }
+          
+          .header-buttons {
+              order: 2;
+              display: flex;
+              gap: 10px;
+              align-items: center;
+          }
+          
+          .header-buttons .btn-outline {
+              display: none;
+          }
+          
+          .hero .experience {
+              display: none;
+          }
+          
+          .experience-badge {
+              display: none !important;
+          }
+          
+          /* Existing styles */
+          .testimonial-card {
+              padding: 15px;
+          }
+          
+          .testimonial-rating {
+              font-size: 1rem;
+          }
+          
+          .author-info h4 {
+              font-size: 1rem;
+          }
+          
+          .author-info span {
+              font-size: 0.8rem;
+          }
+          
+          .slider-dots {
+              margin: 0 10px;
+          }
+          
+          .slider-btn {
+              width: 35px;
+              height: 35px;
+          }
+          
+          .hero h1 {
+              font-size: 1.8rem;
+          }
+          
+          .hero p {
+              font-size: 1.1rem;
+          }
+          
+          .specialty {
+              font-size: 1.1rem;
+          }
+          
+          .experience {
+              font-size: 1rem;
+              padding: 0 15px;
+          }
+          
+          .hero-buttons {
+              flex-direction: column;
+              width: 80%;
+              margin: 0 auto;
+          }
+          
+          .hero-buttons .btn {
+              width: 100%;
+          }
+      }
+    </style>
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <div class="logo">
+            <img alt="Logo del Dr. Guido Díaz Ortega" loading="lazy" src="Imagenes/logo.jpg" class="desktop-logo" />
+            <img alt="Logo del Dr. Guido Díaz Ortega" loading="lazy" src="Imagenes/logo.jpg" class="mobile-logo" style="display: none;" />
+        </div>
+        <div class="header-buttons">
+            <a href="#contacto" class="btn btn-primary">Agendar Cita</a>
+            <a href="#contacto" class="btn btn-outline">Contacto</a>
+        </div>
+    </div>
+</header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero" style="min-height: calc(100vh - 80px); display: flex; align-items: center; position: relative; overflow: hidden; background: #ffffff; padding: 40px 0; margin-top: 80px;">
+            <div class="container" style="position: relative; z-index: 2; height: 100%;">
+                <div class="hero-content" style="text-align: center; color: #333; display: flex; flex-direction: column; justify-content: center; height: 100%;">
+                    <div class="hero-text">
+                        <img src="Imagenes/fotodeperfilguidodiaz.jpg" alt="Dr. Guido Díaz Ortega" style="width: 200px; height: 200px; border-radius: 50%; border: 5px solid #0b0054; margin-bottom: 25px; object-fit: cover; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);">
+                        <h1 style="font-size: 2.5rem; margin-bottom: 15px; color: #0b0054; line-height: 1.2;">Dr. Guido Díaz Ortega</h1>
+                        <p class="specialty" style="font-size: 1.3rem; margin-bottom: 10px; color: #4a90e2; font-weight: 500;">Especialista en Ortopedia y Traumatología</p>
+                        <p class="experience" style="font-size: 1.1rem; margin-bottom: 25px; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.5;">20+ años de experiencia ayudando a pacientes a recuperar su movilidad</p>
+                        <div class="hero-buttons" style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+                            <a href="#contacto" class="btn btn-primary" style="background-color: #4a90e2; border: none; padding: 12px 25px; font-size: 1rem; font-weight: 600; transition: all 0.3s ease;">Agendar Cita</a>
+                            <a href="#especialidades" class="btn btn-secondary" style="background-color: transparent; border: 2px solid #0b0054; color: #0b0054; padding: 12px 25px; font-size: 1rem; font-weight: 600; transition: all 0.3s ease;">Conocer Especialidades</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Especialidades Section -->
+        <section id="especialidades" class="section" style="padding: 40px 0;">
+            <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 15px;">
+                <div class="section-header" style="text-align: center; margin-bottom: 40px;">
+                    <h2 class="section-title" style="font-size: 2.5rem; color: #0b0054; margin-bottom: 15px; word-wrap: break-word;">Nuestras Especialidades</h2>
+                    <p class="section-subtitle" style="font-size: 1.1rem; color: #555; max-width: 800px; margin: 0 auto;">Servicios médicos de alta calidad para el cuidado de tu salud ósea y muscular</p>
+                </div>
+                
+                <!-- Especialidades Slider -->
+                <div class="swiper especialidades-slider">
+                    <div class="swiper-wrapper">
+                        <!-- Slide 1 -->
+                        <div class="swiper-slide">
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <i class="fas fa-bone"></i>
+                                </div>
+                                <h3>Ortopedia General</h3>
+                                <p>Diagnóstico y tratamiento de enfermedades y lesiones del sistema musculoesquelético en pacientes de todas las edades.</p>
+                                <a href="#contacto" class="feature-link">Saber más <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="swiper-slide">
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <i class="fas fa-bone"></i>
+                                </div>
+                                <h3>Traumatología</h3>
+                                <p>Atención especializada en fracturas, esguinces, luxaciones y otras lesiones traumáticas.</p>
+                                <a href="#contacto" class="feature-link">Saber más <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="swiper-slide">
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <i class="fas fa-bone"></i>
+                                </div>
+                                <h3>Cirugía de Columna</h3>
+                                <p>Tratamiento quirúrgico de problemas de columna vertebral, incluyendo hernias discales y escoliosis.</p>
+                                <a href="#contacto" class="feature-link">Saber más <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                        <!-- Slide 4 -->
+                        <div class="swiper-slide">
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <i class="fas fa-bone"></i>
+                                </div>
+                                <h3>Cirugía Articular</h3>
+                                <p>Procedimientos quirúrgicos para el tratamiento de lesiones y enfermedades articulares.</p>
+                                <a href="#contacto" class="feature-link">Saber más <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                        <!-- Slide 5 -->
+                        <div class="swiper-slide">
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <i class="fas fa-bone"></i>
+                                </div>
+                                <h3>Medicina Deportiva</h3>
+                                <p>Prevención, diagnóstico y tratamiento de lesiones relacionadas con la actividad deportiva.</p>
+                                <a href="#contacto" class="feature-link">Saber más <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Pagination -->
+                    <div class="swiper-pagination"></div>
+                </div>
+                <!-- End Swiper -->
+            </div>
+        </section>
+
+        <!-- Sobre Mí Section -->
+        <section id="sobre-mi" class="section bg-light" style="padding: 60px 0;">
+            <div class="container" style="width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 15px;">
+                <div style="text-align: center; margin-bottom: 40px;">
+                    <h2 class="section-title" style="color: #0b0054; font-size: 2.5rem; margin-bottom: 15px;">Sobre Mí</h2>
+                    <p class="section-subtitle" style="color: #666; font-size: 1.2rem; max-width: 800px; margin: 0 auto;">Conoce más sobre mi trayectoria profesional y enfoque de atención</p>
+                </div>
+                
+                <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start;">
+                    <div style="flex: 1 1 100%; max-width: 100%;">
+                        <div style="background: #fff; border-radius: 10px; padding: 30px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                            <h3>Experiencia y Especialización</h3>
+                            <p>Con más de 20 años de experiencia en el campo de la ortopedia y traumatología, el Dr. Guido Díaz Ortega se ha especializado en el diagnóstico y tratamiento de enfermedades y lesiones del sistema musculoesquelético. Su enfoque integral combina los últimos avances médicos con un trato humano y personalizado.</p>
+                            
+                            <h3>Formación Académica</h3>
+                            <ul style="list-style: none; padding: 0; margin: 0 0 30px;">
+                                <li style="display: flex; gap: 15px; margin-bottom: 25px; padding-bottom: 20px; border-bottom: 1px solid #f0f0f0;">
+                                    <i class="fas fa-graduation-cap" style="color: #4a90e2; font-size: 1.5rem; margin-top: 5px;"></i>
+                                    <div>
+                                        <h4 style="margin: 0 0 5px; color: #0b0054; font-size: 1.1rem;">Médico Cirujano</h4>
+                                        <p style="margin: 0 0 5px; color: #666;">Universidad Nacional Mayor de San Marcos</p>
+                                        <span style="color: #888; font-size: 0.9rem;">1990 - 1996</span>
+                                    </div>
+                                </li>
+                                <li style="display: flex; gap: 15px; margin-bottom: 25px; padding-bottom: 20px; border-bottom: 1px solid #f0f0f0;">
+                                    <i class="fas fa-medal" style="color: #4a90e2; font-size: 1.5rem; margin-top: 5px;"></i>
+                                    <div>
+                                        <h4 style="margin: 0 0 5px; color: #0b0054; font-size: 1.1rem;">Especialización en Ortopedia y Traumatología</h4>
+                                        <p style="margin: 0 0 5px; color: #666;">Hospital Nacional Edgardo Rebagliati Martins - EsSalud</p>
+                                        <span style="color: #888; font-size: 0.9rem;">1998 - 2002</span>
+                                    </div>
+                                </li>
+                                <li style="display: flex; gap: 15px; margin-bottom: 25px;">
+                                    <i class="fas fa-award" style="color: #4a90e2; font-size: 1.5rem; margin-top: 5px;"></i>
+                                    <div>
+                                        <h4 style="margin: 0 0 5px; color: #0b0054; font-size: 1.1rem;">Fellowship en Cirugía de Columna</h4>
+                                        <p style="margin: 0 0 5px; color: #666;">Instituto de Columna - Lima, Perú</p>
+                                        <span style="color: #888; font-size: 0.9rem;">2003</span>
+                                    </div>
+                                </li>
+                            </ul>
+                            
+                            <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-top: 30px;">
+                                <a href="#contacto" class="btn btn-primary" style="background-color: #4a90e2; color: white; text-decoration: none; padding: 12px 30px; border-radius: 5px; font-weight: 600; transition: all 0.3s ease; border: none; cursor: pointer; font-size: 1rem;">Agendar Cita</a>
+                                <a href="#" class="btn btn-secondary" style="background-color: transparent; color: #0b0054; text-decoration: none; padding: 12px 30px; border-radius: 5px; font-weight: 600; transition: all 0.3s ease; border: 2px solid #0b0054; cursor: pointer; font-size: 1rem;">Ver CV Completo</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Desktop Carousel -->
+                    <div style="flex: 0 0 45%; max-width: 100%; display: none;">
+                        <div style="border-radius: 10px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                            <div class="carousel-container" style="position: relative; width: 100%;">
+                                <div class="carousel-slide" style="display: flex; transition: transform 0.5s ease;">
+                                    <img src="Imagenes/fotodeperfilguidodiaz.jpg" alt="Dr. Guido Díaz en consulta" style="width: 100%; height: auto; display: block;">
+                                    <img src="Imagenes/operando.jpg" alt="Dr. Guido Díaz realizando procedimiento" style="width: 100%; height: auto; display: block;">
+                                    <img src="Imagenes/operandojuntoaequipomedico.jpg" alt="Dr. Guido Díaz con equipo médico" style="width: 100%; height: auto; display: block;">
+                                    <img src="Imagenes/juntoaequipos.jpg" alt="Dr. Guido Díaz con su equipo" style="width: 100%; height: auto; display: block;">
+                                </div>
+                                <button class="carousel-btn" id="prevBtn" style="position: absolute; top: 50%; left: 10px; transform: translateY(-50%); background: rgba(255,255,255,0.7); border: none; border-radius: 50%; width: 40px; height: 40px; cursor: pointer; font-size: 1.2rem; color: #0b0054; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 5px rgba(0,0,0,0.2);">&#10094;</button>
+                                <button class="carousel-btn" id="nextBtn" style="position: absolute; top: 50%; right: 10px; transform: translateY(-50%); background: rgba(255,255,255,0.7); border: none; border-radius: 50%; width: 40px; height: 40px; cursor: pointer; font-size: 1.2rem; color: #0b0054; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 5px rgba(0,0,0,0.2);">&#10095;</button>
+                                <div class="carousel-indicators" style="position: absolute; bottom: 15px; left: 0; right: 0; display: flex; justify-content: center; gap: 8px;">
+                                    <span class="indicator active" style="width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.5); cursor: pointer; transition: all 0.3s ease;"></span>
+                                    <span class="indicator" style="width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.5); cursor: pointer; transition: all 0.3s ease;"></span>
+                                    <span class="indicator" style="width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.5); cursor: pointer; transition: all 0.3s ease;"></span>
+                                    <span class="indicator" style="width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.5); cursor: pointer; transition: all 0.3s ease;"></span>
+                                </div>
+                            </div>
+                            <div style="background: #0b0054; color: white; text-align: center; padding: 15px; font-weight: bold; font-size: 1.2rem;">
+                                <span>20+ Años de Experiencia</span>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Medios Section -->
+        <section id="medios" class="section" style="background-color: #f8f9fa; padding: 80px 0;">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Conoce Nuestro Trabajo</h2>
+                    <p class="section-subtitle">Mira este video para conocer más sobre nuestros servicios y enfoque</p>
+                </div>
+                
+                <div class="video-container" style="max-width: 900px; margin: 0 auto; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);">
+                    <div class="video-wrapper" style="position: relative; padding-bottom: 56.25%; /* 16:9 Aspect Ratio */ height: 0; overflow: hidden;">
+                        <iframe 
+                            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;"
+                            src="https://www.youtube.com/embed/bXxePF2S-Sw" 
+                            title="Conoce al Dr. Guido Díaz Ortega" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+                
+                <div class="video-caption text-center" style="margin-top: 30px;">
+                    <h3 style="color: var(--primary-color); margin-bottom: 15px;">Experiencia y Profesionalismo</h3>
+                    <p style="max-width: 800px; margin: 0 auto; color: #555; line-height: 1.6;">
+                        En este video, el Dr. Guido Díaz Ortega comparte su enfoque personalizado y los avances en el tratamiento de afecciones ortopédicas. Con más de 20 años de experiencia, cada paciente recibe atención especializada y un plan de tratamiento personalizado.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonios" class="section" style="background-color: #ffffff; padding: 80px 0;">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Lo que dicen nuestros pacientes</h2>
+                    <p class="section-subtitle">Experiencias reales de personas que han confiado en nosotros</p>
+                </div>
+                
+                <div class="testimonials-container" style="max-width: 1000px; margin: 0 auto; position: relative;">
+                    <div class="testimonials-slider" style="overflow: hidden;">
+                        <div class="testimonial-slide active" style="padding: 20px; transition: all 0.5s ease;">
+                            <div class="testimonial-card" style="background: #f8f9fa; border-radius: 15px; padding: 30px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); position: relative; text-align: center;">
+                                <div class="testimonial-quote" style="font-size: 24px; color: var(--primary-color); margin: 0 auto 20px; text-align: center; display: block;">"</div>
+                                <p class="testimonial-text" style="font-size: 1.1rem; line-height: 1.8; color: #555; margin: 0 auto 25px; font-style: italic; max-width: 800px; text-align: center;">
+                                    Después de años de dolor de espalda, el Dr. Díaz encontró la solución que necesitaba. Profesional, atento y con un excelente trato humano. ¡Gracias doctor!
+                                </p>
+                                <div class="testimonial-author" style="display: flex; flex-direction: column; align-items: center; margin-top: 20px;">
+                                    <div class="author-info" style="text-align: center;">
+                                        <h4 style="margin: 0; color: #333; font-size: 1.2rem; font-weight: 600;">Karina Sánchez Lozano</h4>
+                                        <p style="margin: 5px 0 0; color: #777; font-size: 1rem;">Paciente</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="testimonial-slide" style="padding: 20px; transition: all 0.5s ease;">
+                            <div class="testimonial-card" style="background: #f8f9fa; border-radius: 15px; padding: 30px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); position: relative; text-align: center;">
+                                <div class="testimonial-quote" style="font-size: 24px; color: var(--primary-color); margin: 0 auto 20px; text-align: center; display: block;">"</div>
+                                <p class="testimonial-text" style="font-size: 1.1rem; line-height: 1.8; color: #555; margin: 0 auto 25px; font-style: italic; max-width: 800px; text-align: center;">
+                                    Excelente atención profesional. El Dr. Guido Díaz me ayudó a recuperarme de mi lesión de rodilla con un tratamiento efectivo y personalizado. ¡Muy recomendado!
+                                </p>
+                                <div class="testimonial-author" style="display: flex; flex-direction: column; align-items: center; margin-top: 20px;">
+                                    <div class="author-info" style="text-align: center;">
+                                        <h4 style="margin: 0; color: #333; font-size: 1.2rem; font-weight: 600;">Jhonny W León B</h4>
+                                        <p style="margin: 5px 0 0; color: #777; font-size: 1rem;">Paciente</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-nav" style="display: flex; justify-content: center; margin-top: 30px;">
+                        <button class="testimonial-prev" style="background: var(--primary-color); color: white; border: none; width: 40px; height: 40px; border-radius: 50%; margin: 0 10px; cursor: pointer; font-size: 1.2rem; display: flex; align-items: center; justify-content: center;">
+                            &#10094;
+                        </button>
+                        <div class="testimonial-dots" style="display: flex; align-items: center; margin: 0 10px;">
+                            <span class="testimonial-dot active" data-slide="0" style="width: 12px; height: 12px; border-radius: 50%; background: var(--primary-color); margin: 0 5px; cursor: pointer; opacity: 0.5; transition: all 0.3s ease;"></span>
+                            <span class="testimonial-dot" data-slide="1" style="width: 12px; height: 12px; border-radius: 50%; background: var(--primary-color); margin: 0 5px; cursor: pointer; opacity: 0.5; transition: all 0.3s ease;"></span>
+                        </div>
+                        <button class="testimonial-next" style="background: var(--primary-color); color: white; border: none; width: 40px; height: 40px; border-radius: 50%; margin: 0 10px; cursor: pointer; font-size: 1.2rem; display: flex; align-items: center; justify-content: center;">
+                            &#10095;
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section process-section" style="background-color: #f8fafc;">
+    <!-- Scripts -->
+    <script>
+        // Testimonial Slider
+        document.addEventListener('DOMContentLoaded', function() {
+            const slides = document.querySelectorAll('.testimonial-slide');
+            const dots = document.querySelectorAll('.dot');
+            const prevBtn = document.querySelector('.prev-btn');
+            const nextBtn = document.querySelector('.next-btn');
+            let currentSlide = 0;
+            let slideInterval;
+            const slideDuration = 5000; // 5 seconds
+
+            // Show current slide
+            function showSlide(n) {
+                // Hide all slides
+                slides.forEach(slide => {
+                    slide.classList.remove('active');
+                });
+                
+                // Remove active class from all dots
+                dots.forEach(dot => {
+                    dot.classList.remove('active');
+                });
+                
+                // Calculate the actual slide index
+                if (n >= slides.length) {
+                    currentSlide = 0;
+                } else if (n < 0) {
+                    currentSlide = slides.length - 1;
+                } else {
+                    currentSlide = n;
+                }
+                
+                // Show current slide and update dot
+                if (slides[currentSlide]) slides[currentSlide].classList.add('active');
+                if (dots[currentSlide]) dots[currentSlide].classList.add('active');
+            }
+            
+            // Next slide
+            function nextSlide() {
+                showSlide(currentSlide + 1);
+            }
+            
+            // Previous slide
+            function prevSlide() {
+                showSlide(currentSlide - 1);
+            }
+            
+            // Start autoplay
+            function startSlideShow() {
+                slideInterval = setInterval(nextSlide, slideDuration);
+            }
+            
+            // Pause autoplay
+            function pauseSlideShow() {
+                clearInterval(slideInterval);
+            }
+            
+            // Initialize only if elements exist
+            if (slides.length > 0 && dots.length > 0) {
+                // Event listeners
+                if (prevBtn) {
+                    prevBtn.addEventListener('click', () => {
+                        prevSlide();
+                        pauseSlideShow();
+                        startSlideShow();
+                    });
+                }
+                
+                if (nextBtn) {
+                    nextBtn.addEventListener('click', () => {
+                        nextSlide();
+                        pauseSlideShow();
+                        startSlideShow();
+                    });
+                }
+                
+                // Click on dot to navigate to specific slide
+                dots.forEach((dot, index) => {
+                    dot.addEventListener('click', () => {
+                        showSlide(index);
+                        pauseSlideShow();
+                        startSlideShow();
+                    });
+                });
+                
+                // Pause on hover
+                const sliderContainer = document.querySelector('.testimonial-slider');
+                if (sliderContainer) {
+                    sliderContainer.addEventListener('mouseenter', pauseSlideShow);
+                    sliderContainer.addEventListener('mouseleave', startSlideShow);
+                }
+                
+                // Initialize slider
+                showSlide(0);
+                startSlideShow();
+            }
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80, // Adjust for fixed header
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Mobile menu toggle
+            const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+            const navMenu = document.querySelector('.nav-menu');
+            
+            if (mobileMenuBtn && navMenu) {
+                mobileMenuBtn.addEventListener('click', function() {
+                    this.classList.toggle('active');
+                    navMenu.classList.toggle('active');
+                });
+            }
+        });
+    </script>
+<section class="section process-section" style="background-color: #f8fafc;">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Proceso de Consulta</h2>
+            <p class="section-subtitle">Sigue estos sencillos pasos para comenzar tu tratamiento</p>
+        </div>
+        
+        <!-- Gallery Slider -->
+        <div class="swiper gallery-slider" style="margin-bottom: 50px;">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="gallery-item">
+                        <img src="Imagenes/operando.jpg" alt="Dr. Guido Díaz en consulta" class="gallery-image">
+                        <div class="gallery-caption">
+                            <h3>Consulta Especializada</h3>
+                            <p>Evaluación personalizada para cada paciente</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide">
+                    <div class="gallery-item">
+                        <img src="Imagenes/operandojuntoaequipomedico.jpg" alt="Equipo médico" class="gallery-image">
+                        <div class="gallery-caption">
+                            <h3>Tecnología Avanzada</h3>
+                            <p>Equipos de última generación</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide">
+                    <div class="gallery-item">
+                        <img src="Imagenes/juntoaequipos.jpg" alt="Trabajo en equipo" class="gallery-image">
+                        <div class="gallery-caption">
+                            <h3>Equipo Profesional</h3>
+                            <p>Especialistas trabajando juntos</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide">
+                    <div class="gallery-item">
+                        <img src="Imagenes/operandoperfil.jpg" alt="Atención al detalle" class="gallery-image">
+                        <div class="gallery-caption">
+                            <h3>Atención Personalizada</h3>
+                            <p>Enfoque en cada detalle</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Pagination -->
+            <div class="swiper-pagination"></div>
+        </div>
+        
+        <!-- Process Steps Slider -->
+        <div class="swiper process-slider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="process-item">
+                        <div class="process-number">1</div>
+                        <div class="process-content">
+                            <div class="process-icon">
+                                <i class="fas fa-calendar-check"></i>
+                            </div>
+                            <h3>Reserva tu Cita</h3>
+                            <p>Contáctanos al 0999076715 para agendar tu consulta. Ofrecemos atención presencial y telemedicina para tu comodidad.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide">
+                    <div class="process-item">
+                        <div class="process-number">2</div>
+                        <div class="process-content">
+                            <div class="process-icon">
+                                <i class="fas fa-stethoscope"></i>
+                            </div>
+                            <h3>Consulta Inicial</h3>
+                            <p>Evaluación médica completa con revisión de historial clínico y exámenes previos para un diagnóstico preciso.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide">
+                    <div class="process-item">
+                        <div class="process-number">3</div>
+                        <div class="process-content">
+                            <div class="process-icon">
+                                <i class="fas fa-clipboard-check"></i>
+                            </div>
+                            <h3>Plan Personalizado</h3>
+                            <p>Diseñamos un tratamiento a tu medida, explicando cada paso del proceso de recuperación.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide">
+                    <div class="process-item">
+                        <div class="process-number">4</div>
+                        <div class="process-content">
+                            <div class="process-icon">
+                                <i class="fas fa-user-md"></i>
+                            </div>
+                            <h3>Seguimiento Continuo</h3>
+                            <p>Acompañamiento personalizado durante todo tu tratamiento con ajustes según tu evolución.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Pagination -->
+            <div class="swiper-pagination"></div>
+        </div>
+    </div>
+</section>
+
+<section class="section benefits-section" style="background-color: #ffffff; padding: 80px 0;">
+    <div class="container">
+        <div class="section-header text-center">
+            <div style="display: flex; justify-content: center; width: 100%; margin-bottom: 20px;">
+    <img src="Imagenes/Logo Cuadrado.jpg" alt="Logo Dr. Guido Díaz Ortega" class="section-logo" style="max-width: 180px;">
+</div>
+            <h2 class="section-title">¿Por qué elegir nuestros servicios?</h2>
+            <p class="section-subtitle">Descubre las ventajas de confiar en nuestra experiencia y dedicación</p>
+        </div>
+        
+        <!-- Benefits Slider -->
+        <div class="swiper benefits-slider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h3>Experiencia Comprobada</h3>
+                        <p>Más de 20 años de experiencia en ortopedia y traumatología, con miles de pacientes atendidos satisfactoriamente.</p>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-microscope"></i>
+                        </div>
+                        <h3>Tecnología de Vanguardia</h3>
+                        <p>Utilizamos los últimos avances en diagnóstico y tratamiento para ofrecerte la mejor atención posible.</p>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <h3>Atención Personalizada</h3>
+                        <p>Cada paciente es único, por eso diseñamos tratamientos personalizados según tus necesidades específicas.</p>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Resultados Comprobados</h3>
+                        <p>Nuestros pacientes experimentan mejoras significativas en su calidad de vida y movilidad.</p>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3>Enfoque Integral</h3>
+                        <p>No solo tratamos los síntomas, buscamos la raíz del problema para ofrecerte una solución definitiva.</p>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Cobertura Nacional</h3>
+                        <p>Atención en Quito, Guayaquil y Loja. Trabajamos con todas las aseguradoras y ofrecemos descuentos especiales.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Pagination -->
+            <div class="swiper-pagination"></div>
+        </div>
+        
+        <div class="benefits-cta text-center" style="margin-top: 50px;">
+            <a href="#contacto" class="btn btn-primary">Agenda tu cita hoy mismo</a>
+        </div>
+    </div>
+</section>
+
+<!-- Contacto Section -->
+<section id="contacto" class="contact-section" style="padding: 60px 0;">
+    <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 15px;">
+        <div class="section-header" style="text-align: center; margin-bottom: 40px;">
+            <h2 class="section-title" style="font-size: 2.5rem; color: #0b0054; margin-bottom: 15px;">Contáctame</h2>
+            <p class="section-subtitle" style="font-size: 1.1rem; color: #555; max-width: 800px; margin: 0 auto;">Estoy aquí para ayudarte. ¡Agenda tu cita hoy mismo!</p>
+        </div>
+        
+        <div class="contact-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 30px;">
+            <div class="contact-info" style="display: flex; flex-direction: column; gap: 25px;">
+                <div class="contact-card" style="background: #fff; border-radius: 10px; padding: 25px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: transform 0.3s ease; border: 1px solid #eee;">
+                    <div class="contact-icon" style="width: 60px; height: 60px; background: #f0f4ff; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 24px; color: #0b0054;">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3 style="text-align: center; color: #0b0054; margin-bottom: 10px; font-size: 1.3rem;">Teléfono / WhatsApp</h3>
+                    <p style="text-align: center; margin: 0;"><a href="https://api.whatsapp.com/send?phone=593999076715" style="color: #0b0054; text-decoration: none; font-weight: 500; font-size: 1.1rem;">+593 99 907 6715</a></p>
+                </div>
+                
+                <div class="contact-card" style="background: #fff; border-radius: 10px; padding: 25px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: transform 0.3s ease; border: 1px solid #eee;">
+                    <div class="contact-icon" style="width: 60px; height: 60px; background: #f0f4ff; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 24px; color: #0b0054;">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 style="text-align: center; color: #0b0054; margin-bottom: 10px; font-size: 1.3rem;">Email</h3>
+                    <p style="text-align: center; margin: 0;"><a href="mailto:guidodiazortega@hotmail.com" style="color: #0b0054; text-decoration: none; font-weight: 500; font-size: 1rem; word-break: break-word;">guidodiazortega@hotmail.com</a></p>
+                </div>
+                
+                <div class="contact-card" style="background: #fff; border-radius: 10px; padding: 25px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: transform 0.3s ease; border: 1px solid #eee;">
+                    <div class="contact-icon" style="width: 60px; height: 60px; background: #f0f4ff; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 24px; color: #0b0054;">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3 style="text-align: center; color: #0b0054; margin-bottom: 10px; font-size: 1.3rem;">Ubicaciones</h3>
+                    <p style="text-align: center; margin: 0; color: #555; line-height: 1.6;">Quito - Guayaquil - Loja, Ecuador</p>
+                </div>
+            </div>
+            
+            <div class="contact-form" style="background: #fff; border-radius: 10px; padding: 30px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border: 1px solid #eee;">
+                <form id="contactForm" action="#" method="POST" style="display: flex; flex-direction: column; gap: 20px;">
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <input type="text" name="name" placeholder="Nombre completo" required style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 8px; font-size: 1rem; transition: border-color 0.3s ease;" onfocus="this.style.borderColor='#0b0054'" onblur="this.style.borderColor='#ddd'">
+                    </div>
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <input type="email" name="email" placeholder="Correo electrónico" required style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 8px; font-size: 1rem; transition: border-color 0.3s ease;" onfocus="this.style.borderColor='#0b0054'" onblur="this.style.borderColor='#ddd'">
+                    </div>
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <input type="tel" name="phone" placeholder="Teléfono" required style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 8px; font-size: 1rem; transition: border-color 0.3s ease;" onfocus="this.style.borderColor='#0b0054'" onblur="this.style.borderColor='#ddd'">
+                    </div>
+                    <div class="form-group" style="margin-bottom: 0; position: relative;">
+                        <select name="subject" required style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 8px; font-size: 1rem; color: #555; background-color: #fff; -webkit-appearance: none; -moz-appearance: none; appearance: none; background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%230b0054%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E'); background-repeat: no-repeat; background-position: right 15px center; background-size: 12px;" onfocus="this.style.borderColor='#0b0054'" onblur="this.style.borderColor='#ddd';">
+                            <option value="" disabled selected>Seleccione un asunto</option>
+                            <option value="consulta">Consulta médica</option>
+                            <option value="cita">Agendar cita</option>
+                            <option value="informacion">Información general</option>
+                        </select>
+                    </div>
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <textarea name="message" placeholder="Mensaje" rows="5" required style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 8px; font-size: 1rem; resize: vertical; min-height: 120px; transition: border-color 0.3s ease;" onfocus="this.style.borderColor='#0b0054'" onblur="this.style.borderColor='#ddd'"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="background: #0b0054; color: #fff; border: none; padding: 12px 30px; border-radius: 8px; font-size: 1rem; font-weight: 600; cursor: pointer; transition: all 0.3s ease; text-transform: uppercase; letter-spacing: 0.5px; width: 100%; max-width: 250px; margin: 10px auto 0;" onmouseover="this.style.backgroundColor='#090045'" onmouseout="this.style.backgroundColor='#0b0054'">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer" style="background-color: #0b0054; color: #fff; padding: 30px 0 0;">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-about">
+                <div class="footer-logo" style="text-align: center; margin-bottom: 15px;">
+                    <img src="Imagenes/logo.jpg" alt="Dr. Guido Díaz Ortega" style="max-width: 180px; height: auto; border-radius: 8px;">
+                </div>
+                <p style="text-align: center; color: #fff; margin-bottom: 10px;">Especialista en Ortopedia y Traumatología con más de 20 años de experiencia.</p>
+                <div class="footer-social" style="display: flex; justify-content: center; gap: 10px; margin-top: 15px;">
+                    <a href="#" class="social-link" style="color: #fff; width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; text-decoration: none; transition: all 0.3s ease;"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link" style="color: #fff; width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; text-decoration: none; transition: all 0.3s ease;"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link" style="color: #fff; width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; text-decoration: none; transition: all 0.3s ease;"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link" style="color: #fff; width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; text-decoration: none; transition: all 0.3s ease;"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3 class="footer-heading" style="color: #fff; font-size: 1.3rem; margin-bottom: 20px; position: relative; padding-bottom: 10px;">Enlaces Rápidos</h3>
+                <ul style="list-style: none; padding: 0; margin: 0;">
+                    <li style="margin-bottom: 10px;"><a href="#inicio" style="color: #fff; text-decoration: none; transition: all 0.3s ease; display: block; padding: 5px 0;" onmouseover="this.style.paddingLeft='5px'" onmouseout="this.style.paddingLeft='0'">Inicio</a></li>
+                    <li style="margin-bottom: 10px;"><a href="#especialidades" style="color: #fff; text-decoration: none; transition: all 0.3s ease; display: block; padding: 5px 0;" onmouseover="this.style.paddingLeft='5px'" onmouseout="this.style.paddingLeft='0'">Especialidades</a></li>
+                    <li style="margin-bottom: 10px;"><a href="#sobre-mi" style="color: #fff; text-decoration: none; transition: all 0.3s ease; display: block; padding: 5px 0;" onmouseover="this.style.paddingLeft='5px'" onmouseout="this.style.paddingLeft='0'">Sobre Mí</a></li>
+                    <li style="margin-bottom: 10px;"><a href="#testimonios" style="color: #fff; text-decoration: none; transition: all 0.3s ease; display: block; padding: 5px 0;" onmouseover="this.style.paddingLeft='5px'" onmouseout="this.style.paddingLeft='0'">Testimonios</a></li>
+                    <li><a href="#contacto" style="color: #fff; text-decoration: none; transition: all 0.3s ease; display: block; padding: 5px 0;" onmouseover="this.style.paddingLeft='5px'" onmouseout="this.style.paddingLeft='0'">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3 class="footer-heading" style="color: #fff; font-size: 1.3rem; margin-bottom: 20px; position: relative; padding-bottom: 10px;">Contacto</h3>
+                <p style="color: rgba(255,255,255,0.9); margin-bottom: 15px; display: flex; align-items: center; gap: 10px;"><i class="fas fa-phone" style="color: #4a90e2;"></i> <a href="tel:+593999076715" style="color: #fff; text-decoration: none;">+593 99 907 6715</a></p>
+                <p style="color: rgba(255,255,255,0.9); margin-bottom: 15px; display: flex; align-items: center; gap: 10px;"><i class="fas fa-envelope" style="color: #4a90e2;"></i> <a href="mailto:guidodiazortega@hotmail.com" style="color: #fff; text-decoration: none;">guidodiazortega@hotmail.com</a></p>
+                <p style="color: rgba(255,255,255,0.9); margin-bottom: 15px; display: flex; align-items: flex-start; gap: 10px; line-height: 1.5;"><i class="fas fa-map-marker-alt" style="color: #4a90e2; margin-top: 3px;"></i> Quito - Guayaquil - Loja, Ecuador</p>
+            </div>
+        </div>
+        <div class="footer-bottom" style="border-top: 1px solid rgba(255,255,255,0.1); margin-top: 20px; padding: 15px 0; text-align: center; color: rgba(255,255,255,0.7);">
+            <p style="margin: 0 0 10px 0;">&copy; 2023 Dr. Guido Díaz Ortega. Todos los derechos reservados.</p>
+            <p style="margin: 0;">Diseñado por <a href="https://cesarreyesjaramillo.com" target="_blank" style="color: #4a90e2; text-decoration: none;">Automatizo Tu Negocio</a></p>
+        </div>
+    </div>
+</footer>
+    <script>
+        // Remove any potential margin/padding from html/body that could cause white space
+        document.documentElement.style.margin = '0';
+        document.documentElement.style.padding = '0';
+        document.body.style.margin = '0';
+        document.body.style.padding = '0';
+        document.body.style.minHeight = '100vh';
+        document.body.style.display = 'flex';
+        document.body.style.flexDirection = 'column';
+
+        // Carousel Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const carouselSlide = document.querySelector('.carousel-slide');
+            const carouselImages = document.querySelectorAll('.carousel-slide img');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            const indicators = document.querySelectorAll('.indicator');
+            
+            let counter = 0;
+            const size = carouselImages[0].clientWidth;
+            
+            // Set initial position
+            carouselSlide.style.transform = 'translateX(' + (-size * counter) + 'px)';
+            
+            // Next button event listener
+            nextBtn.addEventListener('click', () => {
+                if (counter >= carouselImages.length - 1) return;
+                carouselSlide.style.transition = 'transform 0.5s ease-in-out';
+                counter++;
+                updateCarousel();
+            });
+            
+            // Previous button event listener
+            prevBtn.addEventListener('click', () => {
+                if (counter <= 0) return;
+                carouselSlide.style.transition = 'transform 0.5s ease-in-out';
+                counter--;
+                updateCarousel();
+            });
+            
+            // Indicator click event listeners
+            indicators.forEach((indicator, index) => {
+                indicator.addEventListener('click', () => {
+                    counter = index;
+                    updateCarousel();
+                });
+            });
+            
+            // Auto-advance carousel
+            let slideInterval = setInterval(() => {
+                if (counter >= carouselImages.length - 1) {
+                    counter = -1;
+                    carouselSlide.style.transition = 'none';
+                    carouselSlide.style.transform = 'translateX(' + (-size * (counter + 1)) + 'px)';
+                    setTimeout(() => {
+                        counter++;
+                        carouselSlide.style.transition = 'transform 0.5s ease-in-out';
+                        updateCarousel();
+                    }, 50);
+                } else {
+                    counter++;
+                    updateCarousel();
+                }
+            }, 5000);
+            
+            // Pause auto-advance on hover
+            const carouselContainer = document.querySelector('.carousel-container');
+            carouselContainer.addEventListener('mouseenter', () => {
+                clearInterval(slideInterval);
+            });
+            
+            carouselContainer.addEventListener('mouseleave', () => {
+                clearInterval(slideInterval);
+                slideInterval = setInterval(() => {
+                    if (counter >= carouselImages.length - 1) {
+                        counter = -1;
+                        carouselSlide.style.transition = 'none';
+                        carouselSlide.style.transform = 'translateX(' + (-size * (counter + 1)) + 'px)';
+                        setTimeout(() => {
+                            counter++;
+                            carouselSlide.style.transition = 'transform 0.5s ease-in-out';
+                            updateCarousel();
+                        }, 50);
+                    } else {
+                        counter++;
+                        updateCarousel();
+                    }
+                }, 5000);
+            });
+            
+            // Update carousel position and indicators
+            function updateCarousel() {
+                carouselSlide.style.transform = 'translateX(' + (-size * counter) + 'px)';
+                
+                // Update indicators
+                indicators.forEach((indicator, index) => {
+                    indicator.classList.toggle('active', index === counter);
+                });
+            }
+            
+            // Handle window resize
+            window.addEventListener('resize', () => {
+                const newSize = carouselImages[0].clientWidth;
+                carouselSlide.style.transition = 'none';
+                carouselSlide.style.transform = 'translateX(' + (-newSize * counter) + 'px)';
+                // Force reflow to ensure the transition is reset
+                void carouselSlide.offsetWidth;
+                carouselSlide.style.transition = 'transform 0.5s ease-in-out';
+            });
+
+            // Testimonials Carousel
+            const testimonialSlides = document.querySelectorAll('.testimonial-slide');
+            const testimonialDots = document.querySelectorAll('.testimonial-dot');
+            const prevTestimonialBtn = document.querySelector('.testimonial-prev');
+            const nextTestimonialBtn = document.querySelector('.testimonial-next');
+            let currentTestimonial = 0;
+            let testimonialInterval;
+
+            // Show current testimonial
+            function showTestimonial(n) {
+                // Hide all testimonials
+                testimonialSlides.forEach(slide => {
+                    slide.style.display = 'none';
+                    slide.classList.remove('active');
+                });
+                
+                // Remove active class from all dots
+                testimonialDots.forEach(dot => {
+                    dot.classList.remove('active');
+                });
+                
+                // Calculate the actual slide index
+                if (n >= testimonialSlides.length) {
+                    currentTestimonial = 0;
+                } else if (n < 0) {
+                    currentTestimonial = testimonialSlides.length - 1;
+                } else {
+                    currentTestimonial = n;
+                }
+                
+                // Show current testimonial and update dot
+                if (testimonialSlides[currentTestimonial]) {
+                    testimonialSlides[currentTestimonial].style.display = 'block';
+                    testimonialSlides[currentTestimonial].classList.add('active');
+                }
+                if (testimonialDots[currentTestimonial]) {
+                    testimonialDots[currentTestimonial].classList.add('active');
+                }
+            }
+            
+            // Next testimonial
+            function nextTestimonial() {
+                showTestimonial(currentTestimonial + 1);
+            }
+            
+            // Previous testimonial
+            function prevTestimonial() {
+                showTestimonial(currentTestimonial - 1);
+            }
+            
+            // Start autoplay
+            function startTestimonialSlideShow() {
+                testimonialInterval = setInterval(nextTestimonial, 5000);
+            }
+            
+            // Pause autoplay
+            function pauseTestimonialSlideShow() {
+                clearInterval(testimonialInterval);
+            }
+            
+            // Initialize if elements exist
+            if (testimonialSlides.length > 0) {
+                // Show first testimonial
+                showTestimonial(0);
+                
+                // Event listeners for navigation buttons
+                if (nextTestimonialBtn) {
+                    nextTestimonialBtn.addEventListener('click', () => {
+                        nextTestimonial();
+                        pauseTestimonialSlideShow();
+                        startTestimonialSlideShow();
+                    });
+                }
+                
+                if (prevTestimonialBtn) {
+                    prevTestimonialBtn.addEventListener('click', () => {
+                        prevTestimonial();
+                        pauseTestimonialSlideShow();
+                        startTestimonialSlideShow();
+                    });
+                }
+                
+                // Event listeners for dots
+                testimonialDots.forEach((dot, index) => {
+                    dot.addEventListener('click', () => {
+                        currentTestimonial = index;
+                        showTestimonial(currentTestimonial);
+                        pauseTestimonialSlideShow();
+                        startTestimonialSlideShow();
+                    });
+                });
+                
+                // Start autoplay
+                startTestimonialSlideShow();
+                
+                // Pause on hover
+                const testimonialContainer = document.querySelector('.testimonials-container');
+                if (testimonialContainer) {
+                    testimonialContainer.addEventListener('mouseenter', () => {
+                        pauseTestimonialSlideShow();
+                    });
+                    
+                    testimonialContainer.addEventListener('mouseleave', () => {
+                        startTestimonialSlideShow();
+                    });
+                }
+            }
+        });
+    </script>
+</body>
+</html>
